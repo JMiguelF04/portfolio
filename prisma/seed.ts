@@ -85,14 +85,14 @@ async function main() {
       headlinePt: "Junior Developer",
       headlineEn: "Junior Developer",
       profileImagePath: "/Profile-Photo.png",
-      cvFilePath: "/CV.ENG.pdf",
+      cvFilePath: "/Jorge.Ferreira-CV.pdf",
       locationPt: "Lisboa, Portugal",
       locationEn: "Lisbon, Portugal",
       website: "https://www.jmdaf.dev",
       email: "jmferreira0307@gmail.com",
       phone: "+351 934 597 715",
       yearsOfProgramming: 2,
-      projectsDeveloped: 4,
+      projectsDeveloped: 5,
       englishLevel: "B2/C1",
     },
     create: {
@@ -101,14 +101,14 @@ async function main() {
       headlinePt: "Junior Developer",
       headlineEn: "Junior Developer",
       profileImagePath: "/Profile-Photo.png",
-      cvFilePath: "/CV.ENG.pdf",
+      cvFilePath: "/Jorge.Ferreira-CV.pdf",
       locationPt: "Lisboa, Portugal",
       locationEn: "Lisbon, Portugal",
       website: "https://www.jmdaf.dev",
       email: "jmferreira0307@gmail.com",
       phone: "+351 934 597 715",
       yearsOfProgramming: 2,
-      projectsDeveloped: 4,
+      projectsDeveloped: 5,
       englishLevel: "B2/C1",
     },
   });
@@ -326,6 +326,31 @@ async function main() {
         ],
       ],
     },
+    {
+      slug: "wws-software-engineer",
+      rolePt: "Software Engineer - UI/UX & Automacoes com IA",
+      roleEn: "Software Engineer - UI/UX & AI Automations",
+      company: "WWS data technologies",
+      periodPt: "Ago 2026 - Presente",
+      periodEn: "Aug 2026 - Present",
+      technologies: ["Figma", "UI/UX Design", "LLMs", "AI Automation", "Oracle APEX"],
+      current: true,
+      sortOrder: 4,
+      bullets: [
+        [
+          "Desenho de interfaces UI/UX em Figma e desenvolvimento desses designs em interfaces funcionais.",
+          "Design UI/UX in Figma and develop the designs into working interfaces.",
+        ],
+        [
+          "Implementacao de algoritmos baseados em LLMs, expandindo continuamente o meu conhecimento na area.",
+          "Implement LLM-based algorithms, continuously expanding my knowledge of the field.",
+        ],
+        [
+          "Anteriormente Software Engineer, Oracle APEX (Ago 2026 - Set 2026).",
+          "Previously Software Engineer, Oracle APEX (Aug 2026 - Sep 2026).",
+        ],
+      ],
+    },
   ];
 
   for (const item of experiences) {
@@ -423,6 +448,18 @@ async function main() {
       demo: null,
       academic: true,
       sortOrder: 4,
+    },
+    {
+      slug: "midas",
+      titlePt: "M.I.D.A.S.",
+      titleEn: "M.I.D.A.S.",
+      descriptionPt: "Assistente de IA pessoal que funciona como sistema central da minha vida digital: LLMs locais via Ollama, agentes autonomos em segundo plano, acesso ao computador e a web, e um dashboard com metricas diarias em tempo real.",
+      descriptionEn: "Personal AI assistant that acts as a central operating system for my digital life: local LLMs via Ollama, autonomous background agents, computer and web access, and a live dashboard of daily metrics.",
+      technologies: ["Next.js", "TypeScript", "Supabase", "Ollama", "LLMs", "Three.js"],
+      github: null,
+      demo: null,
+      academic: false,
+      sortOrder: 5,
     },
   ];
 

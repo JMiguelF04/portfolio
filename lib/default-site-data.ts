@@ -14,7 +14,7 @@ export const defaultSiteData: SiteData = {
     email: "jmferreira0307@gmail.com",
     phone: "+351 934 597 715",
     yearsOfProgramming: 2,
-    projectsDeveloped: 4,
+    projectsDeveloped: 5,
     englishLevel: "B2/C1",
   },
   content: {
@@ -219,12 +219,30 @@ export const defaultSiteData: SiteData = {
         { id: "exp-eu-3", textPt: "Integrei solucoes de IA para automacao no desenvolvimento de websites, melhorando a eficiencia operacional.", textEn: "Integrated AI solutions for automation in website development, improving operational efficiency.", sortOrder: 3 },
       ],
     },
+    {
+      id: "exp-wws",
+      slug: "wws-software-engineer",
+      rolePt: "Software Engineer - UI/UX & Automacoes com IA",
+      roleEn: "Software Engineer - UI/UX & AI Automations",
+      company: "WWS data technologies",
+      periodPt: "Ago 2026 - Presente",
+      periodEn: "Aug 2026 - Present",
+      technologies: ["Figma", "UI/UX Design", "LLMs", "AI Automation", "Oracle APEX"],
+      current: true,
+      sortOrder: 4,
+      bullets: [
+        { id: "exp-wws-1", textPt: "Desenho de interfaces UI/UX em Figma e desenvolvimento desses designs em interfaces funcionais.", textEn: "Design UI/UX in Figma and develop the designs into working interfaces.", sortOrder: 1 },
+        { id: "exp-wws-2", textPt: "Implementacao de algoritmos baseados em LLMs, expandindo continuamente o meu conhecimento na area.", textEn: "Implement LLM-based algorithms, continuously expanding my knowledge of the field.", sortOrder: 2 },
+        { id: "exp-wws-3", textPt: "Anteriormente Software Engineer, Oracle APEX (Ago 2026 - Set 2026).", textEn: "Previously Software Engineer, Oracle APEX (Aug 2026 - Sep 2026).", sortOrder: 3 },
+      ],
+    },
   ],
   projects: [
     { id: "project-gco", slug: "gco", titlePt: "GCO - Ginasio Clube Odivelas", titleEn: "GCO - Ginasio Clube Odivelas", descriptionPt: "Website institucional desenvolvido para o Ginasio Clube Odivelas. Projeto focado em performance, responsividade e experiencia do utilizador.", descriptionEn: "Institutional website developed for Ginasio Clube Odivelas. Project focused on performance, responsiveness and user experience.", technologies: ["Next.js", "React", "TypeScript", "Tailwind CSS"], github: null, demo: "https://gcodivelas.pt", academic: false, sortOrder: 1 },
     { id: "project-portfolio", slug: "portfolio", titlePt: "Portfolio Pessoal", titleEn: "Personal Portfolio", descriptionPt: "O meu portfolio pessoal, desenvolvido com Next.js, Prisma e PostgreSQL.", descriptionEn: "My personal portfolio, built with Next.js, Prisma and PostgreSQL.", technologies: ["Next.js", "React", "TypeScript", "Prisma", "PostgreSQL"], github: "https://github.com/JMiguelF04/portfolio", demo: null, academic: false, sortOrder: 2 },
     { id: "project-around-me", slug: "around-me", titlePt: "Around Me", titleEn: "Around Me", descriptionPt: "Plataforma web para descoberta de entretenimento noturno com mapa interativo, check-in e recomendacoes personalizadas.", descriptionEn: "Web platform for nightlife discovery with an interactive map, check-in flow and personalized recommendations.", technologies: ["Next.js", "TypeScript", "SQL", "QGIS", "Figma"], github: "https://github.com/antmmatos/Around-Me", demo: null, academic: true, sortOrder: 3 },
     { id: "project-glup", slug: "glup", titlePt: "Glup - Rastreamento de Hidratacao", titleEn: "Glup - Hydration Tracking", descriptionPt: "Aplicacao movel Android para monitorizacao do consumo diario de agua com metas personalizadas, graficos e recompensas.", descriptionEn: "Android app for daily water tracking with personalized goals, charts and rewards.", technologies: ["Kotlin", "Java", "Android Studio", "SQL", "REST API"], github: "https://github.com/JMiguelF04/ProjetoAPP_Grupo7_D02_Iade", demo: null, academic: true, sortOrder: 4 },
+    { id: "project-midas", slug: "midas", titlePt: "M.I.D.A.S.", titleEn: "M.I.D.A.S.", descriptionPt: "Assistente de IA pessoal que funciona como sistema central da minha vida digital: LLMs locais via Ollama, agentes autonomos em segundo plano, acesso ao computador e a web, e um dashboard com metricas diarias em tempo real.", descriptionEn: "Personal AI assistant that acts as a central operating system for my digital life: local LLMs via Ollama, autonomous background agents, computer and web access, and a live dashboard of daily metrics.", technologies: ["Next.js", "TypeScript", "Supabase", "Ollama", "LLMs", "Three.js"], github: null, demo: null, academic: false, sortOrder: 5 },
   ],
   educationEntries: [
     {
