@@ -77,7 +77,7 @@ export default function ProjectsSection({ content, projects }: ProjectsSectionPr
               {i === 0 && <div />}
 
               <div className={`flex gap-4 ${i === 0 ? "md:absolute md:bottom-8 md:right-8" : ""}`}>
-                {project.github && (
+                {project.academic && project.github && (
                   <a
                     href={project.github}
                     target="_blank"

@@ -4,6 +4,7 @@ import { cache } from "react";
 import { Prisma } from "@prisma/client";
 
 import { defaultSiteData } from "@/lib/default-site-data";
+import { orderSiteData } from "@/lib/order-site-data";
 import { prisma } from "@/lib/prisma";
 import type { SiteData } from "@/lib/site-types";
 
@@ -82,7 +83,7 @@ export const getSiteData = cache(async (): Promise<SiteData> => {
       ]),
     );
 
-    return {
+    return orderSiteData({
       profile,
       content,
       navigationItems,
@@ -94,10 +95,10 @@ export const getSiteData = cache(async (): Promise<SiteData> => {
       experiences,
       projects,
       educationEntries,
-    };
+    });
   } catch (error) {
     if (shouldUseFallback(error)) {
-      return defaultSiteData;
+      return orderSiteData(defaultSiteData);
     }
 
     throw error;

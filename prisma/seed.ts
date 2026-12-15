@@ -304,11 +304,11 @@ async function main() {
       rolePt: "Programador Web",
       roleEn: "Web Developer",
       company: "GCO - Ginásio Clube Odivelas",
-      periodPt: "Jul 2025 - Nov 2025",
-      periodEn: "Jul 2025 - Nov 2025",
+      periodPt: "Jul 2025 - Presente",
+      periodEn: "Jul 2025 - Present",
       technologies: ["Next.js", "React", "TypeScript", "Tailwind CSS", "API Integration"],
-      current: false,
-      sortOrder: 1,
+      current: true,
+      sortOrder: 2,
       bullets: [
         [
           "Fiz o website gcodivelas.pt em Next.js, em conjunto com outro developer.",
@@ -345,7 +345,7 @@ async function main() {
       periodEn: "Feb 2026 - Mar 2026",
       technologies: ["Java", "Artificial Intelligence (AI)", "Machine Learning", "NLP"],
       current: false,
-      sortOrder: 2,
+      sortOrder: 4,
       bullets: [
         [
           "Desenvolvi ferramentas de IA que automatizam funcionalidades importantes, com bibliotecas de modelos de linguagem.",
@@ -362,10 +362,10 @@ async function main() {
       rolePt: "Estagiário",
       roleEn: "Intern",
       company: "Europalco",
-      periodPt: "Mar 2026 - Presente",
-      periodEn: "Mar 2026 - Present",
+      periodPt: "Mar 2026 - Jul 2026",
+      periodEn: "Mar 2026 - Jul 2026",
       technologies: ["RFID", "Monday.com", "Artificial Intelligence (AI)", "Automation"],
-      current: true,
+      current: false,
       sortOrder: 3,
       bullets: [
         [
@@ -391,7 +391,7 @@ async function main() {
       periodEn: "Aug 2026 - Present",
       technologies: ["Figma", "UI/UX Design", "LLMs", "AI Automation", "Oracle APEX"],
       current: true,
-      sortOrder: 4,
+      sortOrder: 1,
       bullets: [
         [
           "Desenho interfaces em Figma e depois transformo esses designs em interfaces que funcionam.",
@@ -467,7 +467,7 @@ async function main() {
       github: null,
       demo: "https://gcodivelas.pt",
       academic: false,
-      sortOrder: 1,
+      sortOrder: 2,
     },
     {
       slug: "portfolio",
@@ -479,7 +479,7 @@ async function main() {
       github: "https://github.com/JMiguelF04/portfolio",
       demo: null,
       academic: false,
-      sortOrder: 2,
+      sortOrder: 3,
     },
     {
       slug: "around-me",
@@ -491,7 +491,7 @@ async function main() {
       github: "https://github.com/antmmatos/Around-Me",
       demo: null,
       academic: true,
-      sortOrder: 3,
+      sortOrder: 4,
     },
     {
       slug: "glup",
@@ -503,7 +503,7 @@ async function main() {
       github: "https://github.com/JMiguelF04/ProjetoAPP_Grupo7_D02_Iade",
       demo: null,
       academic: true,
-      sortOrder: 4,
+      sortOrder: 5,
     },
     {
       slug: "midas",
@@ -515,7 +515,7 @@ async function main() {
       github: null,
       demo: null,
       academic: false,
-      sortOrder: 5,
+      sortOrder: 1,
     },
   ];
 
