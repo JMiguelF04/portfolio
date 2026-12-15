@@ -79,15 +79,13 @@ export const AnimatedSpan = ({
 
   const sequence = useSequence()
   const itemIndex = useItemIndex()
-  const [hasStarted, setHasStarted] = useState(false)
-  useEffect(() => {
-    if (!sequence || itemIndex === null) return
-    if (!sequence.sequenceStarted) return
-    if (hasStarted) return
-    if (sequence.activeIndex === itemIndex) {
-      setHasStarted(true)
-    }
-  }, [sequence, hasStarted, itemIndex])
+  // activeIndex only advances once the item at that index finishes, so an
+  // item has started as soon as the sequence reaches it and stays started.
+  const hasStarted =
+    sequence !== null &&
+    itemIndex !== null &&
+    sequence.sequenceStarted &&
+    sequence.activeIndex >= itemIndex
 
   const shouldAnimate = sequence ? hasStarted : startOnView ? isInView : true
 

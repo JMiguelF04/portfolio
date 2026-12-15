@@ -1,6 +1,6 @@
 "use client";
 
-import { useState, useEffect } from "react";
+import { useState, useEffect, useSyncExternalStore } from "react";
 import { motion, AnimatePresence } from "motion/react";
 import { Terminal, TypingAnimation, AnimatedSpan } from "@/components/Terminal";
 
@@ -9,16 +9,18 @@ interface IntroScreenProps {
   children: React.ReactNode;
 }
 
-export default function IntroScreen({ name, children }: IntroScreenProps) {
-  const [phase, setPhase] = useState<"intro" | "fading" | "done" | "loading">("loading");
+const subscribeNoop = () => () => {};
 
-  useEffect(() => {
-    if (sessionStorage.getItem("intro-seen")) {
-      setPhase("done");
-    } else {
-      setPhase("intro");
-    }
-  }, []);
+export default function IntroScreen({ name, children }: IntroScreenProps) {
+  // null on the server and during hydration, then whether the intro was already seen.
+  const introSeen = useSyncExternalStore(
+    subscribeNoop,
+    () => sessionStorage.getItem("intro-seen") !== null,
+    () => null
+  );
+  const [phaseOverride, setPhase] = useState<"fading" | "done" | null>(null);
+  const phase: "intro" | "fading" | "done" | "loading" =
+    phaseOverride ?? (introSeen === null ? "loading" : introSeen ? "done" : "intro");
 
   useEffect(() => {
     if (phase === "intro") {
