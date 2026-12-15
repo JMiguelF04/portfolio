@@ -1,5 +1,6 @@
 "use client";
 
+import ContactForm from "@/components/ContactForm";
 import type { ContactDetailData, LocalizedText, SocialLinkData } from "@/lib/site-types";
 
 const t = (content: Record<string, LocalizedText>, key: string) =>
@@ -24,6 +25,8 @@ export default function ContactSection({ content, contactDetails, socialLinks }:
             {t(content, "contact.description")}
           </p>
         </div>
+
+        <ContactForm content={content} />
 
         {/* Contact grid */}
         <div className="grid sm:grid-cols-2 gap-4 max-w-2xl mx-auto mb-12">
